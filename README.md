@@ -1,3 +1,4 @@
+<img width="1400" height="350" alt="1751553257649" src="https://github.com/user-attachments/assets/140f72f8-840c-4b7f-a9b2-3aa689bb97e5" />
 # 💫 About Me:
 👋 Hi there! I’m T.S. Sabarish<br>🎓 Pursuing B.Tech in Computer Science and Engineering (CSE) & BS Student<br>🏫 Studying at Saveetha School of Engineering (SIMATS)<br><br>💻 Passionate about:<br>	•	🌐 Web Development<br>	•	🎨 Web Design<br>	•	💻 Full-Stack Development<br>	•	✍️ Graphics Design<br><br>🚀 Currently exploring innovative projects and contributing to open-source!<br>✨ Let’s connect and build something amazing together!
 
