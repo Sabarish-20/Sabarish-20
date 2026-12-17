@@ -1,26 +1,60 @@
-<img width="1400" height="350" alt="1751553257649" src="https://github.com/user-attachments/assets/140f72f8-840c-4b7f-a9b2-3aa689bb97e5" />
-# 💫 About Me:
-👋 Hi there! I’m T.S. Sabarish<br>🎓 Pursuing B.Tech in Computer Science and Engineering (CSE) & BS Student<br>🏫 Studying at Saveetha School of Engineering (SIMATS)<br><br>💻 Passionate about:<br>	•	🌐 Web Development<br>	•	🎨 Web Design<br>	•	💻 Full-Stack Development<br>	•	✍️ Graphics Design<br><br>🚀 Currently exploring innovative projects and contributing to open-source!<br>✨ Let’s connect and build something amazing together!
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/Sabarish-20/Sabarish-20/main/assets/sabarish-dusk.svg" alt="T.S. Sabarish | Applied AI, full-stack development and UI design"/>
+</p>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/5abari5h?igsh=NDh1d2tqYWY0cWJs)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sabarish-t-s-59b288291) 
-
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) !![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)  ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Sabarish-20&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Sabarish-20&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sabarish-20&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Sabarish-20&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p align="center">
+  <img alt="B.Tech SIMATS" src="https://img.shields.io/badge/B.Tech-SIMATS-9460B6?style=flat-square&amp;labelColor=281B3D"/> <img alt="Focus Applied AI" src="https://img.shields.io/badge/Focus-Applied%20AI-9460B6?style=flat-square&amp;labelColor=281B3D"/> <img alt="Based in Chennai" src="https://img.shields.io/badge/Based in-Chennai-9460B6?style=flat-square&amp;labelColor=281B3D"/>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sabarish-t-s-59b288291/"><img alt="LinkedIn Connect" src="https://img.shields.io/badge/LinkedIn-Connect-71489B?style=flat-square&amp;labelColor=281B3D"/></a> <a href="https://github.com/Sabarish-20?tab=repositories"><img alt="GitHub Repositories" src="https://img.shields.io/badge/GitHub-Repositories-71489B?style=flat-square&amp;labelColor=281B3D"/></a> <a href="https://www.instagram.com/5abari5h/"><img alt="Instagram 5abari5h" src="https://img.shields.io/badge/Instagram-5abari5h-71489B?style=flat-square&amp;labelColor=281B3D"/></a>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Sabarish-20&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## ✦ About Me
+
+I'm **T.S. Sabarish**, a B.Tech student in Computer Science and Bio Science at **Saveetha School of Engineering (SIMATS)** in Chennai.
+
+I like working on both sides of a prediction. How does a model spot an oil spill in a radar image? Once it does, how can a map help someone decide which vessel tracks to investigate?
+
+I also enjoy teaching. At a chatbot workshop in Chennai, I helped around 100 students build their own chatbots with Gradio.
+
+## 🛠 Tech Stack
+
+**Languages and web fundamentals**
+
+<img src="https://skillicons.dev/icons?i=python,js,swift,c,cpp,html,css" alt="Python, JavaScript, Swift, C, C++, HTML and CSS"/>
+
+**Applications and data**
+
+<img src="https://skillicons.dev/icons?i=react,tailwind,fastapi,flask,mongodb,sqlite,sklearn" alt="React, Tailwind CSS, FastAPI, Flask, MongoDB, SQLite and scikit-learn"/>
+
+**Design and developer tools**
+
+<img src="https://skillicons.dev/icons?i=figma,ai,blender,vscode,git,github,postman" alt="Figma, Illustrator, Blender, VS Code, Git, GitHub and Postman"/>
+
+## 📂 Featured Projects
+
+| Project | What it does |
+| --- | --- |
+| [**SeaVision AI**](https://github.com/Sabarish-20/SeaVision-AI-Spill-Detection) | Uses satellite radar to detect potential oil spills, then models how the oil drifted to compare its likely origin with vessel tracks. |
+| [**AQUASCAN AI**](https://github.com/Sabarish-20/Sonar-Marine-Detection) | Flags possible marine debris and unusual objects in side-scan sonar images for review in a survey dashboard. |
+| [**BhoomiDrishti-NER**](https://github.com/Sabarish-20/BhoomiDrishtri-NER-Landslide-Monitoring-System) | Maps landslide risk in Northeast India and demonstrates how early warnings could reach communities. Built with React, FastAPI and XGBoost. |
+
+## ☾ Currently Exploring
+
+- **Tamil speech recognition** — testing how well models handle English words in everyday Tamil conversations.
+- **Local voice assistants** — building a lightweight macOS assistant that can run on an 8 GB MacBook Air.
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img width="450" src="https://github-stats-extended.vercel.app/api?username=Sabarish-20&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=211735&amp;title_color=E1B8FF&amp;text_color=F4ECFF&amp;icon_color=CD99FF" alt="Sabarish's GitHub activity"/>
+</p>
+<p align="center">
+  <img width="360" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sabarish-20&amp;layout=compact&amp;hide_border=true&amp;bg_color=211735&amp;title_color=E1B8FF&amp;text_color=F4ECFF" alt="Languages in Sabarish's public repositories"/>
+</p>
+
+---
+
+<p align="center">✦ <a href="https://github.com/Sabarish-20?tab=repositories">Explore all my repositories</a> ✦</p>
